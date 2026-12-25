@@ -1,62 +1,65 @@
 {
   "runtimeTarget": {
-    "name": ".NETCoreApp,Version=v9.0",
+    "name": ".NETCoreApp,Version=v9.0/win-x64",
     "signature": ""
   },
   "compilationOptions": {},
   "targets": {
-    ".NETCoreApp,Version=v9.0": {
+    ".NETCoreApp,Version=v9.0": {},
+    ".NETCoreApp,Version=v9.0/win-x64": {
       "Win11 Research Appl/1.0.0": {
         "dependencies": {
-          "EntityFramework": "6.5.1",
+          "EntityFramework": "6.5.2",
           "Microsoft.AspNetCore.SystemWebAdapters": "2.3.0",
-          "Microsoft.Bcl.AsyncInterfaces": "10.0.6",
-          "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
+          "Microsoft.Bcl.AsyncInterfaces": "11.0.0",
+          "Microsoft.IO.RecyclableMemoryStream": "4.0.1",
           "NetBox": "2.5.3",
           "Newtonsoft.Json": "13.0.4",
-          "SourceGear.sqlite3": "3.50.4.5",
+          "SourceGear.sqlite3": "3.53.4",
           "Storage.Net": "9.3.0",
-          "System.Configuration.ConfigurationManager": "10.0.6",
-          "System.Data.SQLite": "2.0.3",
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.Data.SQLite": "2.0.4",
           "System.Data.SQLite.MSIL": "1.0.119",
-          "System.IO.Pipelines": "10.0.6",
-          "System.Management": "10.0.6",
-          "System.Text.Encodings.Web": "10.0.6",
-          "System.Text.Json": "10.0.6",
+          "System.IO.Pipelines": "11.0.0",
+          "System.Management": "9.0.0",
+          "System.Text.Encodings.Web": "11.0.0",
+          "System.Text.Json": "11.0.0",
           "TaskScheduler": "2.12.2",
           "antidll": "1.0.0",
           "dummyConsoleApp": "1.0.0",
-          "log4net": "3.3.0"
+          "log4net": "3.6.0"
         },
         "runtime": {
           "Win11 Research Appl.dll": {}
         }
       },
-      "EntityFramework/6.5.1": {
+      "EntityFramework/6.5.2": {
         "dependencies": {
-          "System.CodeDom": "10.0.6",
-          "System.Configuration.ConfigurationManager": "10.0.6",
+          "System.Configuration.ConfigurationManager": "11.0.0",
           "System.Data.SqlClient": "4.8.6"
         },
         "runtime": {
           "lib/netstandard2.1/EntityFramework.SqlServer.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.500.124.31603"
+            "fileVersion": "6.500.226.22002",
+            "localPath": "EntityFramework.SqlServer.dll"
           },
           "lib/netstandard2.1/EntityFramework.dll": {
             "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.500.124.31603"
+            "fileVersion": "6.500.226.22002",
+            "localPath": "EntityFramework.dll"
           }
         }
       },
-      "log4net/3.3.0": {
+      "log4net/3.6.0": {
         "dependencies": {
-          "System.Configuration.ConfigurationManager": "10.0.6"
+          "System.Configuration.ConfigurationManager": "11.0.0"
         },
         "runtime": {
           "lib/netstandard2.0/log4net.dll": {
-            "assemblyVersion": "3.3.0.0",
-            "fileVersion": "3.3.0.0"
+            "assemblyVersion": "3.6.0.0",
+            "fileVersion": "3.6.0.0",
+            "localPath": "log4net.dll"
           }
         }
       },
@@ -67,23 +70,26 @@
         "runtime": {
           "lib/net9.0/Microsoft.AspNetCore.SystemWebAdapters.dll": {
             "assemblyVersion": "2.3.0.0",
-            "fileVersion": "2.300.26.11002"
+            "fileVersion": "2.300.26.11002",
+            "localPath": "Microsoft.AspNetCore.SystemWebAdapters.dll"
           }
         }
       },
-      "Microsoft.Bcl.AsyncInterfaces/10.0.6": {
+      "Microsoft.Bcl.AsyncInterfaces/11.0.0": {
         "runtime": {
           "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
-            "assemblyVersion": "10.0.0.6",
-            "fileVersion": "10.0.626.17701"
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Bcl.AsyncInterfaces.dll"
           }
         }
       },
-      "Microsoft.IO.RecyclableMemoryStream/3.0.1": {
+      "Microsoft.IO.RecyclableMemoryStream/4.0.1": {
         "runtime": {
-          "lib/net6.0/Microsoft.IO.RecyclableMemoryStream.dll": {
-            "assemblyVersion": "3.0.1.0",
-            "fileVersion": "3.0.1.0"
+          "lib/net8.0/Microsoft.IO.RecyclableMemoryStream.dll": {
+            "assemblyVersion": "4.0.1.0",
+            "fileVersion": "4.0.1.0",
+            "localPath": "Microsoft.IO.RecyclableMemoryStream.dll"
           }
         }
       },
@@ -91,7 +97,8 @@
         "runtime": {
           "lib/netstandard2.1/NetBox.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.5.3.0"
+            "fileVersion": "2.5.3.0",
+            "localPath": "NetBox.dll"
           }
         }
       },
@@ -99,233 +106,55 @@
         "runtime": {
           "lib/net6.0/Newtonsoft.Json.dll": {
             "assemblyVersion": "13.0.0.0",
-            "fileVersion": "13.0.4.30916"
+            "fileVersion": "13.0.4.30916",
+            "localPath": "Newtonsoft.Json.dll"
           }
         }
       },
       "runtime.native.System.Data.SqlClient.sni/4.7.0": {
         "dependencies": {
-          "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni": "4.4.0",
-          "runtime.win-x64.runtime.native.System.Data.SqlClient.sni": "4.4.0",
-          "runtime.win-x86.runtime.native.System.Data.SqlClient.sni": "4.4.0"
-        }
-      },
-      "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-        "runtimeTargets": {
-          "runtimes/win-arm64/native/sni.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "4.6.25512.1"
-          }
+          "runtime.win-x64.runtime.native.System.Data.SqlClient.sni": "4.4.0"
         }
       },
       "runtime.win-x64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-        "runtimeTargets": {
+        "native": {
           "runtimes/win-x64/native/sni.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "4.6.25512.1"
+            "fileVersion": "4.6.25512.1",
+            "localPath": "sni.dll"
           }
         }
       },
-      "runtime.win-x86.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-        "runtimeTargets": {
-          "runtimes/win-x86/native/sni.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "4.6.25512.1"
-          }
-        }
-      },
-      "SourceGear.sqlite3/3.50.4.5": {
-        "runtimeTargets": {
-          "runtimes/android-arm/native/libe_sqlite3.so": {
-            "rid": "android-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/android-arm64/native/libe_sqlite3.so": {
-            "rid": "android-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/android-x64/native/libe_sqlite3.so": {
-            "rid": "android-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/android-x86/native/libe_sqlite3.so": {
-            "rid": "android-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a": {
-            "rid": "browser-wasm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/ios-arm/native/e_sqlite3.a": {
-            "rid": "ios-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/ios-arm64/native/e_sqlite3.a": {
-            "rid": "ios-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/iossimulator-arm64/native/e_sqlite3.a": {
-            "rid": "iossimulator-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/iossimulator-x64/native/e_sqlite3.a": {
-            "rid": "iossimulator-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/iossimulator-x86/native/e_sqlite3.a": {
-            "rid": "iossimulator-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-arm/native/libe_sqlite3.so": {
-            "rid": "linux-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-arm64/native/libe_sqlite3.so": {
-            "rid": "linux-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-armel/native/libe_sqlite3.so": {
-            "rid": "linux-armel",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-mips64/native/libe_sqlite3.so": {
-            "rid": "linux-mips64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-arm/native/libe_sqlite3.so": {
-            "rid": "linux-musl-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-arm64/native/libe_sqlite3.so": {
-            "rid": "linux-musl-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-riscv64/native/libe_sqlite3.so": {
-            "rid": "linux-musl-riscv64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-s390x/native/libe_sqlite3.so": {
-            "rid": "linux-musl-s390x",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-x64/native/libe_sqlite3.so": {
-            "rid": "linux-musl-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-ppc64le/native/libe_sqlite3.so": {
-            "rid": "linux-ppc64le",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-riscv64/native/libe_sqlite3.so": {
-            "rid": "linux-riscv64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-s390x/native/libe_sqlite3.so": {
-            "rid": "linux-s390x",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x64/native/libe_sqlite3.so": {
-            "rid": "linux-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x86/native/libe_sqlite3.so": {
-            "rid": "linux-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib": {
-            "rid": "maccatalyst-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/maccatalyst-x64/native/libe_sqlite3.dylib": {
-            "rid": "maccatalyst-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/osx-arm64/native/libe_sqlite3.dylib": {
-            "rid": "osx-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/osx-x64/native/libe_sqlite3.dylib": {
-            "rid": "osx-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-arm64/native/e_sqlite3.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "3.50.4.5"
-          },
+      "SourceGear.sqlite3/3.53.4": {
+        "native": {
           "runtimes/win-x64/native/e_sqlite3.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "3.50.4.5"
-          },
-          "runtimes/win-x86/native/e_sqlite3.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "3.50.4.5"
+            "fileVersion": "3.53.4.0",
+            "localPath": "e_sqlite3.dll"
           }
         }
       },
       "Storage.Net/9.3.0": {
         "dependencies": {
-          "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
+          "Microsoft.IO.RecyclableMemoryStream": "4.0.1",
           "NetBox": "2.5.3",
-          "System.Text.Json": "10.0.6"
+          "System.Text.Json": "11.0.0"
         },
         "runtime": {
           "lib/netstandard2.1/Storage.Net.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.3.0.0"
+            "fileVersion": "9.3.0.0",
+            "localPath": "Storage.Net.dll"
           }
         }
       },
-      "System.CodeDom/10.0.6": {
-        "runtime": {
-          "lib/net9.0/System.CodeDom.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
-          }
-        }
-      },
-      "System.Configuration.ConfigurationManager/10.0.6": {
+      "System.Configuration.ConfigurationManager/11.0.0": {
         "dependencies": {
-          "System.Diagnostics.EventLog": "10.0.6",
-          "System.Security.Cryptography.ProtectedData": "10.0.6"
+          "System.Security.Cryptography.ProtectedData": "11.0.0"
         },
         "runtime": {
-          "lib/net9.0/System.Configuration.ConfigurationManager.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
+          "lib/netstandard2.0/System.Configuration.ConfigurationManager.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Configuration.ConfigurationManager.dll"
           }
         }
       },
@@ -334,42 +163,31 @@
           "runtime.native.System.Data.SqlClient.sni": "4.7.0"
         },
         "runtime": {
-          "lib/netcoreapp2.1/System.Data.SqlClient.dll": {
-            "assemblyVersion": "4.6.1.6",
-            "fileVersion": "4.700.23.52603"
-          }
-        },
-        "runtimeTargets": {
-          "runtimes/unix/lib/netcoreapp2.1/System.Data.SqlClient.dll": {
-            "rid": "unix",
-            "assetType": "runtime",
-            "assemblyVersion": "4.6.1.6",
-            "fileVersion": "4.700.23.52603"
-          },
           "runtimes/win/lib/netcoreapp2.1/System.Data.SqlClient.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "4.6.1.6",
-            "fileVersion": "4.700.23.52603"
+            "fileVersion": "4.700.23.52603",
+            "localPath": "System.Data.SqlClient.dll"
           }
         }
       },
-      "System.Data.SQLite/2.0.3": {
+      "System.Data.SQLite/2.0.4": {
         "runtime": {
           "lib/netstandard2.1/System.Data.SQLite.dll": {
-            "assemblyVersion": "2.0.3.0",
-            "fileVersion": "2.0.3.0"
+            "assemblyVersion": "2.0.4.0",
+            "fileVersion": "2.0.4.0",
+            "localPath": "System.Data.SQLite.dll"
           }
         }
       },
       "System.Data.SQLite.EF6/1.0.119": {
         "dependencies": {
-          "EntityFramework": "6.5.1"
+          "EntityFramework": "6.5.2"
         },
         "runtime": {
           "lib/netstandard2.1/System.Data.SQLite.EF6.dll": {
             "assemblyVersion": "1.0.119.0",
-            "fileVersion": "1.0.119.0"
+            "fileVersion": "1.0.119.0",
+            "localPath": "System.Data.SQLite.EF6.dll"
           }
         }
       },
@@ -378,181 +196,142 @@
           "System.Data.SQLite.EF6": "1.0.119"
         }
       },
-      "System.Diagnostics.EventLog/10.0.6": {
+      "System.IO.Pipelines/11.0.0": {
         "runtime": {
-          "lib/net9.0/System.Diagnostics.EventLog.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
-          }
-        },
-        "runtimeTargets": {
-          "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.Messages.dll": {
-            "rid": "win",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll": {
-            "rid": "win",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
+          "lib/netstandard2.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.IO.Pipelines.dll"
           }
         }
       },
-      "System.IO.Pipelines/10.0.6": {
+      "System.Management/9.0.0": {
         "runtime": {
-          "lib/net9.0/System.IO.Pipelines.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
-          }
-        }
-      },
-      "System.Management/10.0.6": {
-        "dependencies": {
-          "System.CodeDom": "10.0.6"
-        },
-        "runtime": {
-          "lib/net9.0/System.Management.dll": {
-            "assemblyVersion": "10.0.0.6",
-            "fileVersion": "10.0.626.17701"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net9.0/System.Management.dll": {
-            "rid": "win",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.6",
-            "fileVersion": "10.0.626.17701"
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809",
+            "localPath": "System.Management.dll"
           }
         }
       },
       "System.Runtime.Caching/9.0.11": {
         "dependencies": {
-          "System.Configuration.ConfigurationManager": "10.0.6"
+          "System.Configuration.ConfigurationManager": "11.0.0"
         },
         "runtime": {
-          "lib/net9.0/System.Runtime.Caching.dll": {
-            "assemblyVersion": "9.0.0.11",
-            "fileVersion": "9.0.1125.51716"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net9.0/System.Runtime.Caching.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "9.0.0.11",
-            "fileVersion": "9.0.1125.51716"
+            "fileVersion": "9.0.1125.51716",
+            "localPath": "System.Runtime.Caching.dll"
           }
         }
       },
-      "System.Security.Cryptography.ProtectedData/10.0.6": {
+      "System.Security.Cryptography.ProtectedData/11.0.0": {
         "runtime": {
-          "lib/net9.0/System.Security.Cryptography.ProtectedData.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
+          "lib/netstandard2.0/System.Security.Cryptography.ProtectedData.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Security.Cryptography.ProtectedData.dll"
           }
         }
       },
-      "System.Text.Encodings.Web/10.0.6": {
+      "System.Text.Encodings.Web/11.0.0": {
         "runtime": {
-          "lib/net9.0/System.Text.Encodings.Web.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
-          }
-        },
-        "runtimeTargets": {
-          "runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll": {
-            "rid": "browser",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
-          },
-          "runtimes/win/lib/net9.0/System.Text.Encodings.Web.dll": {
-            "rid": "win",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
+          "lib/netstandard2.0/System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Text.Encodings.Web.dll"
           }
         }
       },
-      "System.Text.Json/10.0.6": {
+      "System.Text.Json/11.0.0": {
         "dependencies": {
-          "System.IO.Pipelines": "10.0.6",
-          "System.Text.Encodings.Web": "10.0.6"
+          "Microsoft.Bcl.AsyncInterfaces": "11.0.0",
+          "System.IO.Pipelines": "11.0.0",
+          "System.Text.Encodings.Web": "11.0.0"
         },
         "runtime": {
-          "lib/net9.0/System.Text.Json.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.626.17701"
+          "lib/netstandard2.0/System.Text.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Text.Json.dll"
           }
         }
       },
       "TaskScheduler/2.12.2": {
-        "dependencies": {
-          "System.Diagnostics.EventLog": "10.0.6"
-        },
         "runtime": {
           "lib/net9.0-windows7.0/Microsoft.Win32.TaskScheduler.dll": {
             "assemblyVersion": "2.12.2.0",
-            "fileVersion": "2.12.2.0"
+            "fileVersion": "2.12.2.0",
+            "localPath": "Microsoft.Win32.TaskScheduler.dll"
           }
         },
         "resources": {
           "lib/net9.0-windows7.0/de/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "de"
+            "locale": "de",
+            "localPath": "de/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/es/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "es"
+            "locale": "es",
+            "localPath": "es/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/fr/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "fr"
+            "locale": "fr",
+            "localPath": "fr/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/it/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "it"
+            "locale": "it",
+            "localPath": "it/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/ja/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "ja"
+            "locale": "ja",
+            "localPath": "ja/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/pl/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "pl"
+            "locale": "pl",
+            "localPath": "pl/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/ru/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "ru"
+            "locale": "ru",
+            "localPath": "ru/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/sv/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "sv"
+            "locale": "sv",
+            "localPath": "sv/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/tr/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "tr"
+            "locale": "tr",
+            "localPath": "tr/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "zh-CN"
+            "locale": "zh-CN",
+            "localPath": "zh-CN/Microsoft.Win32.TaskScheduler.resources.dll"
           },
           "lib/net9.0-windows7.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll": {
-            "locale": "zh-Hant"
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll"
           }
         }
       },
       "antidll/1.0.0": {
         "dependencies": {
-          "EntityFramework": "6.5.1",
+          "EntityFramework": "6.5.2",
           "Microsoft.AspNetCore.SystemWebAdapters": "2.3.0",
-          "Microsoft.Bcl.AsyncInterfaces": "10.0.6",
-          "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
+          "Microsoft.Bcl.AsyncInterfaces": "11.0.0",
+          "Microsoft.IO.RecyclableMemoryStream": "4.0.1",
           "NetBox": "2.5.3",
           "Newtonsoft.Json": "13.0.4",
-          "SourceGear.sqlite3": "3.50.4.5",
+          "SourceGear.sqlite3": "3.53.4",
           "Storage.Net": "9.3.0",
-          "System.Configuration.ConfigurationManager": "10.0.6",
-          "System.Data.SQLite": "2.0.3",
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.Data.SQLite": "2.0.4",
           "System.Data.SQLite.MSIL": "1.0.119",
-          "System.IO.Pipelines": "10.0.6",
-          "System.Management": "10.0.6",
-          "System.Text.Encodings.Web": "10.0.6",
-          "System.Text.Json": "10.0.6",
+          "System.IO.Pipelines": "11.0.0",
+          "System.Management": "9.0.0",
+          "System.Text.Encodings.Web": "11.0.0",
+          "System.Text.Json": "11.0.0",
           "TaskScheduler": "2.12.2",
-          "log4net": "3.3.0"
+          "log4net": "3.6.0"
         },
         "runtime": {
           "antidll.dll": {
@@ -585,19 +364,19 @@
       "serviceable": false,
       "sha512": ""
     },
-    "EntityFramework/6.5.1": {
+    "EntityFramework/6.5.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-sQRP2lWg1i3aAGWqdliAM8zrGx7LHMUk+9/MoxUjwfTZYGMXvZ2JYZTlyTm1PqDxvn3c9E3U76TWDON7Y5+CVA==",
-      "path": "entityframework/6.5.1",
-      "hashPath": "entityframework.6.5.1.nupkg.sha512"
+      "sha512": "sha512-8iOcnaKcgkWh35s8EhknnENNwwqvrBJ7jeNbQITbGo1mIeIOhGPfVdNOXZ3Y496T6e6wfXvz0WeXlgMdcgVYSA==",
+      "path": "entityframework/6.5.2",
+      "hashPath": "entityframework.6.5.2.nupkg.sha512"
     },
-    "log4net/3.3.0": {
+    "log4net/3.6.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-wtZ7K4XGWDxeQqHbUybwIug/3AAzhKcmroLf4ENfE5GsaDIMqT3GLX24f18XPFY8Qg9vaxfMSAODwWAXqkjI/Q==",
-      "path": "log4net/3.3.0",
-      "hashPath": "log4net.3.3.0.nupkg.sha512"
+      "sha512": "sha512-LKkom1WX2wJWe7COrfGvQwaobvLrzxI2ky/IrEFyQlsmj/HGTy284fKiTqb1IusL7zozOgKlzAp56twVMyujBw==",
+      "path": "log4net/3.6.0",
+      "hashPath": "log4net.3.6.0.nupkg.sha512"
     },
     "Microsoft.AspNetCore.SystemWebAdapters/2.3.0": {
       "type": "package",
@@ -606,19 +385,19 @@
       "path": "microsoft.aspnetcore.systemwebadapters/2.3.0",
       "hashPath": "microsoft.aspnetcore.systemwebadapters.2.3.0.nupkg.sha512"
     },
-    "Microsoft.Bcl.AsyncInterfaces/10.0.6": {
+    "Microsoft.Bcl.AsyncInterfaces/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Os4eB/5WwgiBoFpOmQjEpo8sbFzbWrONvfqK52E7pl4YQoIWFlyeWdOxxxPMHNYFCDD3biT5NzDzNZCo/6kDLw==",
-      "path": "microsoft.bcl.asyncinterfaces/10.0.6",
-      "hashPath": "microsoft.bcl.asyncinterfaces.10.0.6.nupkg.sha512"
+      "sha512": "sha512-Uw3pD0oeX6kNS+pa8U9VaqUh3tcdQeY/cUILF89zDLeYgvfat0pzIi9kjK1nkA9u+3R7ZtAY9GsU1cgqVS+u4A==",
+      "path": "microsoft.bcl.asyncinterfaces/11.0.0",
+      "hashPath": "microsoft.bcl.asyncinterfaces.11.0.0.nupkg.sha512"
     },
-    "Microsoft.IO.RecyclableMemoryStream/3.0.1": {
+    "Microsoft.IO.RecyclableMemoryStream/4.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-s/s20YTVY9r9TPfTrN5g8zPF1YhwxyqO6PxUkrYTGI2B+OGPe9AdajWZrLhFqXIvqIW23fnUE4+ztrUWNU1+9g==",
-      "path": "microsoft.io.recyclablememorystream/3.0.1",
-      "hashPath": "microsoft.io.recyclablememorystream.3.0.1.nupkg.sha512"
+      "sha512": "sha512-+AgZ8B7QIcy2MZyqp1eeJlSgt03h0oyPeEhNWb1aAdgV9C0l8HdboJ1yt/DMu9qv7HTOA18WJUzKWB3j/WlTqg==",
+      "path": "microsoft.io.recyclablememorystream/4.0.1",
+      "hashPath": "microsoft.io.recyclablememorystream.4.0.1.nupkg.sha512"
     },
     "NetBox/2.5.3": {
       "type": "package",
@@ -641,13 +420,6 @@
       "path": "runtime.native.system.data.sqlclient.sni/4.7.0",
       "hashPath": "runtime.native.system.data.sqlclient.sni.4.7.0.nupkg.sha512"
     },
-    "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-LbrynESTp3bm5O/+jGL8v0Qg5SJlTV08lpIpFesXjF6uGNMWqFnUQbYBJwZTeua6E/Y7FIM1C54Ey1btLWupdg==",
-      "path": "runtime.win-arm64.runtime.native.system.data.sqlclient.sni/4.4.0",
-      "hashPath": "runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
-    },
     "runtime.win-x64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
       "type": "package",
       "serviceable": true,
@@ -655,19 +427,12 @@
       "path": "runtime.win-x64.runtime.native.system.data.sqlclient.sni/4.4.0",
       "hashPath": "runtime.win-x64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
     },
-    "runtime.win-x86.runtime.native.System.Data.SqlClient.sni/4.4.0": {
+    "SourceGear.sqlite3/3.53.4": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-YhEdSQUsTx+C8m8Bw7ar5/VesXvCFMItyZF7G1AUY+OM0VPZUOeAVpJ4Wl6fydBGUYZxojTDR3I6Bj/+BPkJNA==",
-      "path": "runtime.win-x86.runtime.native.system.data.sqlclient.sni/4.4.0",
-      "hashPath": "runtime.win-x86.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
-    },
-    "SourceGear.sqlite3/3.50.4.5": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-UtnipXhJYZKQOQIfpws/msLK7IRhMplE1CZCaZLIQXRnGD474QVpO/J9nMlQQY8NZueGz1aidjoxDRnrC1NT3Q==",
-      "path": "sourcegear.sqlite3/3.50.4.5",
-      "hashPath": "sourcegear.sqlite3.3.50.4.5.nupkg.sha512"
+      "sha512": "sha512-aXPX39R0Vgivhi95Z82TRenG56bSOs+Hnt8h1GV0nmfuRaANObd3LC44eoZwszmQqALjaV3ZnBQRej8m5E0L4Q==",
+      "path": "sourcegear.sqlite3/3.53.4",
+      "hashPath": "sourcegear.sqlite3.3.53.4.nupkg.sha512"
     },
     "Storage.Net/9.3.0": {
       "type": "package",
@@ -676,19 +441,12 @@
       "path": "storage.net/9.3.0",
       "hashPath": "storage.net.9.3.0.nupkg.sha512"
     },
-    "System.CodeDom/10.0.6": {
+    "System.Configuration.ConfigurationManager/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-q/RljtXSlPZrLEq/001cIrg65HZvuS2eWbFQLC5qyNFMrjZaWxGZ/O4G1xcOHx2UtuUqRknO0/j7HkNnPlI6Bg==",
-      "path": "system.codedom/10.0.6",
-      "hashPath": "system.codedom.10.0.6.nupkg.sha512"
-    },
-    "System.Configuration.ConfigurationManager/10.0.6": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-NQyzNGPPKUf5ykuPcUl1oKiY/gS+r9iASQmc8ITcwC6jBC20C9aFMIrBznpirpkoRev6I+p9n11u5QcqTfr+vg==",
-      "path": "system.configuration.configurationmanager/10.0.6",
-      "hashPath": "system.configuration.configurationmanager.10.0.6.nupkg.sha512"
+      "sha512": "sha512-EECIyxAPpkd/qek46ZGH/EyfEJHLS5BUxi627flzzoNsO6e4dpLC68Xj8Nl+YxFcfzBMWLu9/tyRKufbTshBAQ==",
+      "path": "system.configuration.configurationmanager/11.0.0",
+      "hashPath": "system.configuration.configurationmanager.11.0.0.nupkg.sha512"
     },
     "System.Data.SqlClient/4.8.6": {
       "type": "package",
@@ -697,12 +455,12 @@
       "path": "system.data.sqlclient/4.8.6",
       "hashPath": "system.data.sqlclient.4.8.6.nupkg.sha512"
     },
-    "System.Data.SQLite/2.0.3": {
+    "System.Data.SQLite/2.0.4": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-5I9dVqmHp1v0dhco21btIRkUE47zHSy4t6bRLwIO6nGZ1mxGIL1f1yp1zWI/AAZFfdUz7n6RrH1hyi/6EhlIeQ==",
-      "path": "system.data.sqlite/2.0.3",
-      "hashPath": "system.data.sqlite.2.0.3.nupkg.sha512"
+      "sha512": "sha512-iiawN8l6QBzLZTK2BQRyq/1XmvDONghjvXoDhkkQgPTG8bRIsmIxJV1+Lc75fviNgMnjAE3wxReVJAF7P1hkoQ==",
+      "path": "system.data.sqlite/2.0.4",
+      "hashPath": "system.data.sqlite.2.0.4.nupkg.sha512"
     },
     "System.Data.SQLite.EF6/1.0.119": {
       "type": "package",
@@ -718,26 +476,19 @@
       "path": "system.data.sqlite.msil/1.0.119",
       "hashPath": "system.data.sqlite.msil.1.0.119.nupkg.sha512"
     },
-    "System.Diagnostics.EventLog/10.0.6": {
+    "System.IO.Pipelines/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-RMe4gRBwSVd1O6HVRjNwLgcH2jjrT8sHyNRJegZLX68voA+HzMf1xZPvFxMMDpyW86B9U2pYslgl4DFCE61WyA==",
-      "path": "system.diagnostics.eventlog/10.0.6",
-      "hashPath": "system.diagnostics.eventlog.10.0.6.nupkg.sha512"
+      "sha512": "sha512-F3biHUDT5JWIKhEcZrRjKuYy7XGZOe3GOU2N6rSOQeZBx+Ko/PY7K+VaC3BwD+ofQ9k0MXIhEB7uqJSRkZAkQQ==",
+      "path": "system.io.pipelines/11.0.0",
+      "hashPath": "system.io.pipelines.11.0.0.nupkg.sha512"
     },
-    "System.IO.Pipelines/10.0.6": {
+    "System.Management/9.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-98dV8iAMdOzlB7iZ8OOJ3Wj/LNMV+x2c0DCM4EyFEz/kEVmB1+49HwnocY703amF2BguoZZXk4t3lPSfbcHOgA==",
-      "path": "system.io.pipelines/10.0.6",
-      "hashPath": "system.io.pipelines.10.0.6.nupkg.sha512"
-    },
-    "System.Management/10.0.6": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Tk/SyPDi0CbRrB23mUzPL4DHBBUFeF83OxfvvwyY3c4rPlhWtJXn/n3okXwdkPbh6RTC5HZjMCROBRoDZ45fOw==",
-      "path": "system.management/10.0.6",
-      "hashPath": "system.management.10.0.6.nupkg.sha512"
+      "sha512": "sha512-bVh4xAMI5grY5GZoklKcMBLirhC8Lqzp63Ft3zXJacwGAlLyFdF4k0qz4pnKIlO6HyL2Z4zqmHm9UkzEo6FFsA==",
+      "path": "system.management/9.0.0",
+      "hashPath": "system.management.9.0.0.nupkg.sha512"
     },
     "System.Runtime.Caching/9.0.11": {
       "type": "package",
@@ -746,26 +497,26 @@
       "path": "system.runtime.caching/9.0.11",
       "hashPath": "system.runtime.caching.9.0.11.nupkg.sha512"
     },
-    "System.Security.Cryptography.ProtectedData/10.0.6": {
+    "System.Security.Cryptography.ProtectedData/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-XsGj3pcZ4PIqz9Vhk7ymbL9iNQzOAnDzHmMBqK1rzjjfQBJ4AUZVJQWbDmTKUS8BIXX53QBDRrdiCpwdWfZM9A==",
-      "path": "system.security.cryptography.protecteddata/10.0.6",
-      "hashPath": "system.security.cryptography.protecteddata.10.0.6.nupkg.sha512"
+      "sha512": "sha512-iS9iyAMwLDPFBzTdcREDkzRBYmwy7aENYl7EXxAvnNJNCbl7+UVRgJfWaVLtVjSeDmT3JIItgGODmuAPljXFww==",
+      "path": "system.security.cryptography.protecteddata/11.0.0",
+      "hashPath": "system.security.cryptography.protecteddata.11.0.0.nupkg.sha512"
     },
-    "System.Text.Encodings.Web/10.0.6": {
+    "System.Text.Encodings.Web/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-o7zWD39jHesxpHyMSWAf+CjM+NaEIV49IJ8tasAsnaVkRcLP33+5aobgxeKLJRLQQfeciO7BbW5vXCUMzPoU6w==",
-      "path": "system.text.encodings.web/10.0.6",
-      "hashPath": "system.text.encodings.web.10.0.6.nupkg.sha512"
+      "sha512": "sha512-yNdu/KHBHq1rCu0d6TwKWNL1SvomZB4c/S0l4XKF1PX0gOIlPfnGVeBg7sQ3dmgy5e3UA+JGidak3abyBdlYAQ==",
+      "path": "system.text.encodings.web/11.0.0",
+      "hashPath": "system.text.encodings.web.11.0.0.nupkg.sha512"
     },
-    "System.Text.Json/10.0.6": {
+    "System.Text.Json/11.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-eU/JSsGWpQPE+rkBJjFjsmtaPsu1kCLqFYeW3NS715+z/dP2/BsCl6R7BFGcjhg+rm5WHblllC3p7QS+sS3HtA==",
-      "path": "system.text.json/10.0.6",
-      "hashPath": "system.text.json.10.0.6.nupkg.sha512"
+      "sha512": "sha512-hyLfq7fRYbq8m3ENGqgEYkqxLeLx2xmNMlf6UG1a7RQo9OsTsfm4Ch/E6O+A5vYQ2ThneLUn1CHF644lmH5QhA==",
+      "path": "system.text.json/11.0.0",
+      "hashPath": "system.text.json.11.0.0.nupkg.sha512"
     },
     "TaskScheduler/2.12.2": {
       "type": "package",
